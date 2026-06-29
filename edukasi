@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Edukasi</title>
+    <link rel="stylesheet" href="style.css/css" />
+  </head>
+  <body>
+    <header>
+      <!-- NAVIGASI -->
+      <nav>
+        <div>
+          
+          <img src="/images/bookmarks.svg" alt="bookmarks" width="50px"><a href="login.html">Masuk</a>
+          <a href="registrasi.html">Registrasi</a>
+          <a href="#latihanTKA">Latihan TKA</a>
+          <a href="contact.html">Kontak kami</a>
+        </div>
+      </nav>
+    </header>
+    
+    <!-- HALAMAN UTAMA -->
+    <main>
+      <hr />
+      <h1>Tes Kemampuan Akademik</h1>
+      <img src="https://images.unsplash.com/photo-1560785477-d43d2b34e0df?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dGVzdHN8ZW58MHx8MHx8fDA%3D" alt="tests">
+      <p>
+      <strong>Tes Kemampuan Akademik (TKA)</strong> adalah asesmen terstandar
+      yang dirancang untuk mengukur penguasaan materi, penalaran, dan pemahaman
+      konsep akademik siswa. Hasil tes ini memberikan sertifikat resmi yang
+      berfungsi sebagai validator nilai rapor dalam seleksi perguruan tinggi,
+      syarat masuk jenjang pendidikan selanjutnya, dan penyetaraan nilai jalur
+      nonformal.
+      </p>
+      <h3>Mengapa TKA Diadakan?</h3>
+      <p>
+      Tujuan utama TKA adalah untuk menjawab tantangan penilaian yang beragam
+      antar sekolah, sehingga kemampuan siswa dapat diukur secara objektif dan
+      adil. Ini rincian manfaatnya:
+      </p>
+      <img src="/images/tka-1.png" alt="mengapa tka?" width="300px">
+      <ul>
+        <li>
+        <strong>Seleksi & Penyetaraan:</strong>Menjadi data pembanding yang
+        objektif untuk penerimaan siswa dan mahasiswa baru, termasuk sebagai
+        validator Seleksi Nasional Berdasarkan Prestasi (SNBP).
+        </li>
+        <li>
+        <strong>Pemetaan Nasional:</strong>Membantu pemerintah mengevaluasi dan
+        memetakan kualitas pendidikan secara merata.
+        </li>
+        <li>
+        <strong>Evaluasi Individu:</strong>Memberikan informasi yang valid
+        kepada siswa dan orang tua mengenai kekuatan serta kelemahan dalam mata
+        pelajaran tertentu.
+        </li>
+      </ul>
+      <h3>Siapa yang Mengikuti TKA?</h3>
+      <p>
+      TKA bersifat tidak wajib, tetapi sangat disarankan untuk diikuti oleh
+      siswa pada tingkat akhir di setiap jenjang pendidikan:
+        <ul>
+          <li>Kelas 6 SD/MI</li>
+          <li>Kelas 9 SMP/MTs</li>
+          <li>Kelas 12 SMA/MA/SMK/MAK (atau Kelas 13 untuk program kejuruan 4 tahun)</li>
+        </ul>
+      </p>
+      <img src="/images/tka-2.png" alt="siapa?" height="300px">
+      <h3>Mata Pelajaran yang Diujikan</h3>
+      <p>Berbeda dengan ujian yang hanya mengandalkan hafalan, TKA menekankan pada penalaran dan berpikir tingkat tinggi <i>(Higher-Order Thinking Skills).</i></p>
+      <ul>
+        <li><strong>SD & SMP:</strong>Umumnya menguji mata pelajaran dasar seperti Bahasa Indonesia dan Matematika.</li>
+        <li><strong>SMA/SMK:</strong>Mencakup mata pelajaran wajib (Bahasa Indonesia, Bahasa Inggris, Matematika) ditambah <strong>mata pelajaran pilihan</strong> yang disesuaikan dengan program studi atau jurusan yang ingin dituju siswa.</li>
+      </ul>
+      <img src="/images/tka-3.png" alt="Mata Pelajaran" height="300px">
+      <h3>Perbedaan TKA dengan Asesmen Lain</h3>
+      <p>Banyak yang salah mengartikan TKA dengan ujian terdahulu. Berikut adalah perbedaan utamanya:</p>
+      <ul>
+        <li><strong>TKA vs Ujian Nasional (UN):</strong>TKA <strong>bukan</strong> syarat kelulusan sekolah dan bersifat tidak wajib.</li>
+        <li><strong>TKA vs Asesmen Nasional (AN):</strong> AN ditujukan untuk mengevaluasi mutu sekolah secara menyeluruh (hasilnya berupa rapor sekolah), sedangkan TKA ditujukan untuk menilai capaian akademik <strong>individu siswa.</strong></li>
+      </ul>
+      <hr>
+    </main>
+    
+    <!-- FOOTER -->
+    <footer>
+    <h3 id="latihanTKA">Latihan TKA</h3>
+    <ul>
+      <li><a href="#">SD</a></li>
+      <li><a href="#">SMP</a></li>
+      <li><a href="#">SMA/SMK</a></li>
+    </ul>
+    <hr>
+    <p>Dibuat oleh Buyung Edward-IF206</p>
+    </footer>
+  </body>
+</html>
